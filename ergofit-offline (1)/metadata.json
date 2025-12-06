@@ -1,0 +1,5 @@
+{
+  "name": "ErgoFit Offline",
+  "description": "A standalone, offline-capable ergonomic workstation calculator and visualizer.",
+  "requestFramePermissions": []
+}
